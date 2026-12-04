@@ -141,6 +141,7 @@ figure img { background: transparent }
 .grid2 > figure img, .grid2 .card > figure img, .grid3 figure img, .vs .card figure img { max-height: none; object-fit: contain }
 .media figure img { max-height: none }
 </style>
+<style>.top a.lang{border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:var(--r);padding:7px 13px;font-size:.85rem;font-weight:600;text-decoration:none;letter-spacing:.04em}.top a.lang:hover{background:rgba(255,255,255,.12)}@media(max-width:560px){.top .t{display:none}}</style>
 </head>
 <body>
 
@@ -149,6 +150,7 @@ figure img { background: transparent }
   <span class="t">Borstelbak &amp; pastaniveau &middot; HA480 &amp; HA180</span>
   <span class="sp"></span>
   <button onclick="window.print()">Afdrukken</button>
+  <a class="lang" href="fr/" hreflang="fr" lang="fr" title="Version fran&ccedil;aise" data-href="fr/" onclick="this.href=this.dataset.href+location.hash">FR</a>
 </header>
 
 <div class="hero">
@@ -611,5 +613,6 @@ figure img { background: transparent }
  </div>
 </footer>
 
+<script>addEventListener("load",function(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()})</script>
 </body>
 </html>
