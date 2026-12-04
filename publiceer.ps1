@@ -20,6 +20,8 @@ $css = '<style>.top a.lang{border:1px solid rgba(255,255,255,.35);color:#fff;bor
 
 # Na het laden van de afbeeldingen opnieuw naar de sectie uit de link scrollen (de afbeeldingen verschuiven de layout).
 $js = '<script>addEventListener("load",function(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()})</script>'
+# Bezoekersteller (GoatCounter, zonder cookies). Dashboard: https://jellemaertens.goatcounter.com
+$js += "`n" + '<script data-goatcounter="https://jellemaertens.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
 
 foreach ($p in $pages) {
     $html = [System.IO.File]::ReadAllText($p.Src, $utf8)
